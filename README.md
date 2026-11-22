@@ -28,7 +28,7 @@ B.Tech CSE student (2025–2029) based in Lucknow. I build, deploy, and scale fu
 
 ## 📈 Currently Leveling Up
 
-- **DSA**: 50+ NeetCode 150 problems — [public submissions](https://github.com/Happy-devloper/neetcode-submissions) · 6-week daily streak · 264 contributions in 2026
+- **DSA**: 50+ NeetCode 150 problems — [public submissions](https://github.com/Happy-devloper/neetcode-submissions)
 - **System Design**: scalable architecture, databases, caching
 - **Backend**: robust APIs, SQL schema design
 
