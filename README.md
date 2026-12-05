@@ -20,7 +20,7 @@ Desktop Application built using Electron. Can record screen, live preview and se
 
 A Bouquet website using React and Vite. Can securely share bouquets using shareable links.
 
-## Co-author of "Isolating Turn Segmentation from Long-Context Degradation in Agentic LLMs". A published scoping review and experimental framework analyzing long-context limitations in LLMs.
+### Co-author of "Isolating Turn Segmentation from Long-Context Degradation in Agentic LLMs". A published scoping review and experimental framework analyzing long-context limitations in LLMs.
 DOI: https://doi.org/10.5281/zenodo.23263144
 
 ## Tech Stack
