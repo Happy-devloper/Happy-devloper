@@ -44,5 +44,5 @@ DOI: https://doi.org/10.5281/zenodo.23263144
 
 ## Get in touch
 
-- LinkedIn: [linkedin.com/in/ravi-kumar-366822371](https://www.linkedin.com/in/ravi-kumar-366822371/)
+- LinkedIn: [linkedin.com/in/ravi-srivastava-366822371](www.linkedin.com/in/ravi-srivastava-366822371)
 - Email: happydevlopment@gmail.com
